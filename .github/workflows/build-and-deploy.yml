@@ -8,16 +8,12 @@ jobs:
     runs-on: ${{ matrix.runs-on }}
     strategy:
       matrix:
-        os: [linux, windows, macos, ios]
+        os: [linux, windows]
         include:
           - os: linux
             runs-on: ubuntu-22.04
           - os: windows
             runs-on: windows-2022
-          - os: macos
-            runs-on: macos-latest
-          - os: ios
-            runs-on: macos-14
 
     steps:
       - uses: actions/checkout@v4
